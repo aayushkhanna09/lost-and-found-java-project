@@ -1,0 +1,11 @@
+# Compiled target folder
+/target/
+
+# VS Code settings
+.vscode/
+
+# Server runtime
+/server/
+
+# Log files
+*.log
